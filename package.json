@@ -1,0 +1,29 @@
+{
+  "name": "api-yandex-id-iab",
+  "version": "1.0.0",
+  "description": "Реализация приложения на Node.js используя Passport-Yandex с блоком мгновенной авторизации",
+  "homepage": "https://github.com/Gronik4/api-yandex-id-iab#readme",
+  "bugs": {
+    "url": "https://github.com/Gronik4/api-yandex-id-iab/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gronik4/api-yandex-id-iab.git"
+  },
+  "license": "ISC",
+  "author": "Gronik4",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "nodemon": "^3.1.11",
+    "passport": "^0.7.0",
+    "passport-yandex": "^0.0.5"
+  }
+}
