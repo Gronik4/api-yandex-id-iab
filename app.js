@@ -22,7 +22,7 @@ passport.deserializeUser((obj, done) => {
 passport.use(new YandexStrategy({
         clientID: process.env.YANDEX_CLIENT_ID,
         clientSecret: process.env.YANDEX_CLIENT_SECRET,
-        callbackURL: "http://127.0.0.1:3000/auth/yandex/callback"
+        callbackURL: "https://gronik4.github.io/api-yandex-id-iab/"
     },
     (accessToken, refreshToken, profile, done) => {
         console.log('new YandexStrategy');
@@ -33,13 +33,13 @@ passport.use(new YandexStrategy({
 ));
 
 
+
 const app = express();
 app.use(require('cookie-parser')());
 app.use(require('express-session')({
     secret: process.env.COOKIE_SECRET || "COOKIE_SECRET",
 }));
 
-app.set('view engine', 'ejs');
 app.use(passport.initialize());
 app.use(passport.session());
 
@@ -56,6 +56,7 @@ app.get('/profile',
 );
 
 app.get('/auth/yandex',
+    ()=> console.log('/auth/yandex'),
     passport.authenticate('yandex'),
 );
 
