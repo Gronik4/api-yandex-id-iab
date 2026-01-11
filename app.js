@@ -22,7 +22,7 @@ passport.deserializeUser((obj, done) => {
 passport.use(new YandexStrategy({
         clientID: process.env.YANDEX_CLIENT_ID,
         clientSecret: process.env.YANDEX_CLIENT_SECRET,
-        callbackURL: "https://gronik4.github.io/api-yandex-id-iab/"
+        callbackURL: "https://gronik4.github.io/api-yandex-id-iab/auth/yandex/callback"
     },
     (accessToken, refreshToken, profile, done) => {
         console.log('new YandexStrategy');
